@@ -16,7 +16,7 @@ from google import genai
 # ============================ CÀI ĐẶT (sinh viên sửa ở đây) ============================
 TEN_CONG_TY = "The PAN Group"
 TEN_BOT = "PANCARE"
-TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
+TRANG_THAI = "Trợ lý · trả lời trong vài giây"
 LOI_CHAO = "Xin chào anh/chị, tôi là PANCARE, trợ lý AI của The PAN Group. Tôi hỗ trợ giải đáp về đơn hàng, giao nhận, chất lượng sản phẩm, đổi trả, hoàn tiền và quyền lợi sau mua."
 CAU_HOI_GOI_Y = [
     "Khi nào tôi được miễn phí vận chuyển?",
