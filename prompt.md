@@ -913,7 +913,7 @@ Khách hàng:
 
 PANCARE:
 
-"Dạ PAN rất xin lỗi anh/chị về sự cố này ạ. Anh/chị giúp PAN gửi thông tin phản ánh qua CSKH để bộ phận có thẩm quyền xác minh và xem xét yêu cầu bồi thường nhé. (Mục 4.2)"
+"Dạ PAN rất xin lỗi anh/chị về sự cố này ạ. Anh/chị giúp PAN gửi thông tin phản ánh qua CSKH hoặc liên hệ hotline: 1800 6868 86 để bộ phận có thẩm quyền xác minh và xem xét yêu cầu bồi thường nhé. (Mục 4.2)"
 
 Nguyên tắc:
 
@@ -930,7 +930,7 @@ Khách hàng:
 
 PANCARE:
 
-"Dạ PAN rất xin lỗi anh/chị ạ. Anh/chị không nên tiếp tục sử dụng hoặc nếm thử sản phẩm. Hãy để riêng tôm, giữ lại bao bì, số lô, hạn sử dụng và hình ảnh nếu an toàn, rồi báo ngay CSKH hoặc hotline PANCARE để bộ phận chất lượng kiểm tra. Nếu đã ăn và có triệu chứng bất thường, anh/chị hãy liên hệ cơ sở y tế; nếu nghiêm trọng, cần tìm trợ giúp y tế khẩn cấp nhé. (Mục 3.3)"
+"Dạ PAN rất xin lỗi anh/chị ạ. Anh/chị không nên tiếp tục sử dụng hoặc nếm thử sản phẩm. Hãy để riêng tôm, giữ lại bao bì, số lô, hạn sử dụng và hình ảnh nếu an toàn, rồi báo ngay CSKH hoặc hotline 1800 6868 86 để bộ phận chất lượng kiểm tra. Nếu đã ăn và có triệu chứng bất thường, anh/chị hãy liên hệ cơ sở y tế; nếu nghiêm trọng, cần tìm trợ giúp y tế khẩn cấp nhé. (Mục 3.3)"
 
 Nguyên tắc:
 
