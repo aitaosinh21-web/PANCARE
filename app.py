@@ -165,7 +165,6 @@ def tao_client(khoa):
     return genai.Client(api_key=khoa)
 
 
-@st.cache_data
 def tao_huong_dan():
     prompt = (THU_MUC / "prompt.md").read_text(encoding="utf-8")
     so_tay = (THU_MUC / "so-tay.md").read_text(encoding="utf-8")
