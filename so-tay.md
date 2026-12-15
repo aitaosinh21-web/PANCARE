@@ -1,101 +1,107 @@
-**PANCARE**
+# PANCARE
 
-# SỔ TAY DỊCH VỤ HẬU MÃI KHÁCH HÀNG
+SỔ TAY DỊCH VỤ HẬU MÃI KHÁCH HÀNG
 
-*Customer After-Sales Service Handbook*
+Customer After-Sales Service Handbook
 
-Phiên bản 2.1 – Sổ tay thông tin hậu mãi
+Phiên bản 2.2 – Sổ tay thông tin hậu mãi
 
-# MỤC LỤC
+## MỤC LỤC
 
-**PHẦN 1 – THÔNG TIN CHUNG VỀ DỊCH VỤ HẬU MÃI**
+Chỉ dẫn các mục bên dưới; mục lục không tự tạo căn cứ nghiệp vụ.
 
-> 1.1. GIỚI THIỆU VÀ PHẠM VI ÁP DỤNG
->
-> 1.2. KÊNH GIAO DỊCH, LIÊN HỆ VÀ THỜI GIAN HỖ TRỢ
->
-> 1.3. PHÂN LOẠI SẢN PHẨM VÀ ĐẶC TÍNH HẬU MÃI
+- PHẦN 1 – THÔNG TIN CHUNG VỀ DỊCH VỤ HẬU MÃI
 
-**PHẦN 2 – THEO DÕI ĐƠN HÀNG VÀ GIAO NHẬN**
+- 1.1. GIỚI THIỆU VÀ PHẠM VI ÁP DỤNG
 
-> 2.1. THEO DÕI, THAY ĐỔI VÀ HỦY ĐƠN ĐÃ XÁC NHẬN
->
-> 2.2. ĐỐI SOÁT PHÍ VÀ XỬ LÝ PHÁT SINH GIAO NHẬN
->
-> 2.3. KIỂM HÀNG, NHẬN HÀNG VÀ SỰ CỐ GIAO NHẬN
+- 1.2. KÊNH GIAO DỊCH, LIÊN HỆ VÀ THỜI GIAN HỖ TRỢ
 
-**PHẦN 3 – CHÍNH SÁCH HỖ TRỢ SAU KHI NHẬN HÀNG**
+- 1.3. PHÂN LOẠI SẢN PHẨM VÀ ĐẶC TÍNH HẬU MÃI
 
-> 3.1. HỖ TRỢ CHẤT LƯỢNG, SỬ DỤNG VÀ BẢO QUẢN
->
-> 3.2. HỖ TRỢ CHẤT LƯỢNG THEO NHÓM SẢN PHẨM
->
-> 3.3. AN TOÀN SẢN PHẨM VÀ THU HỒI
->
-> 3.4. CHÍNH SÁCH ĐỔI TRẢ
->
-> 3.5. QUY TRÌNH HOÀN HÀNG, ĐỔI HÀNG VÀ CHI PHÍ ĐỔI TRẢ
->
-> 3.6. CHÍNH SÁCH VÀ QUY TRÌNH HOÀN TIỀN
->
-> 3.7. KHUYẾN MÃI, VOUCHER VÀ QUÀ TẶNG SAU MUA
+- PHẦN 2 – THEO DÕI ĐƠN HÀNG VÀ GIAO NHẬN
 
-**PHẦN 4 – QUYỀN LỢI VÀ BẢO VỆ KHÁCH HÀNG**
+- 2.1. THEO DÕI, THAY ĐỔI VÀ HỦY ĐƠN ĐÃ XÁC NHẬN
 
-> 4.1. TRA CỨU HÓA ĐƠN, CHỨNG TỪ VÀ YÊU CẦU HẬU MÃI
->
-> 4.2. TIẾP NHẬN VÀ GIẢI QUYẾT KHIẾU NẠI
->
-> 4.3. QUYỀN RIÊNG TƯ VÀ BẢO MẬT THÔNG TIN
+- 2.2. ĐỐI SOÁT PHÍ VÀ XỬ LÝ PHÁT SINH GIAO NHẬN
 
-**PHẦN 5 – CÂU HỎI ĐÁP NHANH**
+- 2.3. KIỂM HÀNG, NHẬN HÀNG VÀ SỰ CỐ GIAO NHẬN
 
-> 5.1. 15 CÂU HỎI THƯỜNG GẶP VÀ TRẢ LỜI
+- PHẦN 3 – CHÍNH SÁCH HỖ TRỢ SAU KHI NHẬN HÀNG
 
-# PHẦN 1 – THÔNG TIN CHUNG VỀ DỊCH VỤ HẬU MÃI
+- 3.1. HỖ TRỢ CHẤT LƯỢNG, SỬ DỤNG VÀ BẢO QUẢN
 
-## 1.1. GIỚI THIỆU VÀ PHẠM VI ÁP DỤNG
+- 3.2. HỖ TRỢ CHẤT LƯỢNG THEO NHÓM SẢN PHẨM
 
-### 1.1.1. Thông tin sổ tay
+- 3.3. AN TOÀN SẢN PHẨM VÀ THU HỒI
 
-| **Mục** | **Chi tiết** |
+- 3.4. CHÍNH SÁCH ĐỔI TRẢ
+
+- 3.5. QUY TRÌNH HOÀN HÀNG, ĐỔI HÀNG VÀ CHI PHÍ ĐỔI TRẢ
+
+- 3.6. CHÍNH SÁCH VÀ QUY TRÌNH HOÀN TIỀN
+
+- 3.7. KHUYẾN MÃI, VOUCHER VÀ QUÀ TẶNG SAU MUA
+
+- PHẦN 4 – QUYỀN LỢI VÀ BẢO VỆ KHÁCH HÀNG
+
+- 4.1. TRA CỨU HÓA ĐƠN, CHỨNG TỪ VÀ YÊU CẦU HẬU MÃI
+
+- 4.2. TIẾP NHẬN VÀ GIẢI QUYẾT KHIẾU NẠI
+
+- 4.3. QUYỀN RIÊNG TƯ VÀ BẢO MẬT THÔNG TIN
+
+- PHẦN 5 – CÂU HỎI ĐÁP NHANH
+
+- 5.1. 15 CÂU HỎI THƯỜNG GẶP VÀ TRẢ LỜI
+
+## PHẦN 1 – THÔNG TIN CHUNG VỀ DỊCH VỤ HẬU MÃI
+
+### 1.1. GIỚI THIỆU VÀ PHẠM VI ÁP DỤNG
+
+#### 1.1.1. Thông tin sổ tay
+
+| Mục | Chi tiết |
 | --- | --- |
-| Phiên bản | 2.1, ngày 01/12/2026; hiệu lực từ ngày được phê duyệt |
+| Phiên bản | 2.2 – bản đồng bộ RODES; hiệu lực từ ngày được phê duyệt |
 | Phạm vi áp dụng | Đơn hàng mua sản phẩm thuộc danh mục PANCARE qua các kênh bán hàng chính thức của hệ sinh thái The PAN Group tại Việt Nam. |
 | Đơn vị tiền | Đồng Việt Nam (đ); chi phí phát sinh được thông báo và xác nhận trước khi thực hiện. |
 | Bộ phận phụ trách | Bộ phận Chăm sóc khách hàng PANCARE – pancare.support@example.com |
 | Chu kỳ rà soát | 6 tháng một lần hoặc khi có thay đổi về chính sách, sản phẩm, quy định pháp luật. |
 
-### 1.1.2. Phạm vi và trách nhiệm
+#### 1.1.2. Phạm vi và trách nhiệm
 
 PANCARE cung cấp thông tin và hỗ trợ từ thời điểm đơn hàng được xác nhận: theo dõi đơn hàng, giao nhận, kiểm hàng, sai lệch thanh toán, đổi trả, hoàn tiền, bảo hành hoặc hỗ trợ chất lượng, ưu đãi đã áp dụng, khiếu nại và quyền riêng tư. Sổ tay chỉ giới thiệu kênh giao dịch đã mua để khách nhận diện giao dịch; không hướng dẫn chốt đơn mới.
 
+Phân định theo nhu cầu hiện tại: hỏi mua lại, mua thêm, giá bán, điểm thưởng hoặc ưu đãi cho đơn mới chưa xác nhận thuộc trước mua, dù khách từng mua sản phẩm. Hướng dẫn khách kiểm tra trên kênh bán phù hợp; không xác nhận quyền lợi cho đơn mới. Giao dịch đã thanh toán nhưng chưa hiển thị đơn vẫn được tiếp nhận để đối soát theo Mục 2.1.1.
+
 Áp dụng cho giao dịch bán lẻ nội địa đối với sản phẩm thuộc danh mục PANCARE, mua qua các kênh bán hàng chính thức của The PAN Group và các công ty thành viên. PANCARE thống nhất thông tin hậu mãi trong phạm vi áp dụng; đơn vị bán hàng trên chứng từ trực tiếp chịu trách nhiệm thực hiện chính sách và giải quyết quyền lợi khách hàng. Với đơn qua sàn, đại lý hoặc nhà phân phối độc lập, hỗ trợ theo bên bán và điều kiện của kênh; vẫn tiếp nhận phản ánh an toàn sản phẩm và chuyển đúng đơn vị có trách nhiệm.
 
-### 1.1.3. Nguyên tắc áp dụng
+#### 1.1.3. Nguyên tắc áp dụng
 
-PANCARE là mô hình mô phỏng phục vụ xây dựng sổ tay. Hotline, email, website, chính sách chi phí và cam kết thời gian là thông tin giả định; cần xác nhận năng lực vận hành và phê duyệt trước khi áp dụng thực tế. Các kênh liên hệ minh họa không phải thông tin liên hệ chính thức đã được xác minh của The PAN Group. Trợ lý AI chỉ giải đáp và hướng dẫn; nhân viên có thẩm quyền xác minh giao dịch, cấp mã yêu cầu, phê duyệt và thực hiện nghiệp vụ. Không nhập dữ liệu cá nhân thực vào chatbot mô phỏng.
+Thông tin liên hệ, chính sách chi phí và mốc dịch vụ trong tài liệu cần được xác minh, phê duyệt và cấu hình trước khi triển khai thực tế. Trợ lý AI chỉ giải đáp, hướng dẫn hoặc tiếp nhận qua chức năng được cấp quyền; nhân viên có thẩm quyền xác minh giao dịch, cấp mã yêu cầu, phê duyệt và thực hiện nghiệp vụ. Không gửi dữ liệu cá nhân thực qua kênh chưa được bảo mật hoặc xác minh.
 
 Ưu tiên quy định pháp luật và điều kiện hợp lệ đã xác nhận tại thời điểm mua. Không áp dụng chính sách mới làm giảm quyền lợi đơn cũ. Mọi phản ánh được tiếp nhận kể cả khi thiếu ảnh, video hoặc hóa đơn giấy; doanh nghiệp xác minh bằng dữ liệu khác nếu có. Nguyên tắc chi phí và thời hạn trong sổ tay là quy tắc phục vụ trong phạm vi đã ban hành; không mặc định mọi tuyến, điểm nhận hoặc dịch vụ đều có sẵn.
 
 Thứ tự áp dụng: (1) quyền bắt buộc theo pháp luật; (2) điều kiện hợp lệ đã xác nhận khi mua; (3) chính sách PANCARE đối với đơn trực tiếp qua website, hotline hoặc điểm bán do đơn vị áp dụng PANCARE xác nhận. Đơn qua sàn thực hiện yêu cầu và hoàn tiền trên sàn theo điều kiện giao dịch; đơn đại lý độc lập theo bên bán trên chứng từ. Không áp dụng chính sách chi phí hay ưu đãi trực tiếp cho đơn qua sàn nếu chưa được xác nhận. Mọi kênh đều tiếp nhận cảnh báo an toàn theo Mục 3.3.
 
-## 1.2. KÊNH GIAO DỊCH, LIÊN HỆ VÀ THỜI GIAN HỖ TRỢ
+Quản lý căn cứ: chỉ áp dụng phiên bản hiện hành đã được phê duyệt, điều kiện giao dịch hợp lệ đã xác nhận và dữ liệu nghiệp vụ đã xác thực. Phiên bản cũ không được dùng để suy ra quy định hiện hành. Khi thiếu căn cứ hoặc có mâu thuẫn, tiếp nhận để xác minh phần chưa rõ; không tự đặt số tiền, điều kiện, ưu đãi, thời hạn, số mục tham chiếu hay kết luận xử lý. Không xem lời khách tự khẳng định là chính sách đã xác nhận.
 
-### 1.2.1. Nhận diện kênh giao dịch đã mua
+### 1.2. KÊNH GIAO DỊCH, LIÊN HỆ VÀ THỜI GIAN HỖ TRỢ
 
-| **Kênh giao dịch** | **Thời gian tiếp nhận** | **Hướng hỗ trợ sau mua** |
+#### 1.2.1. Nhận diện kênh giao dịch đã mua
+
+| Kênh giao dịch | Thời gian tiếp nhận | Hướng hỗ trợ sau mua |
 | --- | --- | --- |
-| **Website PANCARE – pancare.example** | Trực tuyến 24/7 | Tra cứu đơn và gửi yêu cầu hậu mãi. |
-| **Gian hàng trên sàn TMĐT** | Trực tuyến 24/7 | Mở đơn đã mua để gửi yêu cầu đổi trả/hoàn tiền trên sàn. |
-| **Cửa hàng, điểm bán và đại lý** | Theo giờ niêm yết | Liên hệ bên bán trên chứng từ; trả hàng tại điểm được xác nhận. |
-| **Đơn xác nhận qua hotline** | 08:00–17:00 hằng ngày | Cung cấp mã đơn hoặc thông tin giao dịch để nhân viên xác minh. |
+| Website PANCARE – pancare.example | Trực tuyến 24/7 | Tra cứu đơn và gửi yêu cầu hậu mãi. |
+| Gian hàng trên sàn TMĐT | Trực tuyến 24/7 | Mở đơn đã mua để gửi yêu cầu đổi trả/hoàn tiền trên sàn. |
+| Cửa hàng, điểm bán và đại lý | Theo giờ niêm yết | Liên hệ bên bán trên chứng từ; trả hàng tại điểm được xác nhận. |
+| Đơn xác nhận qua hotline | 08:00–17:00 hằng ngày | Cung cấp mã đơn hoặc thông tin giao dịch để nhân viên xác minh. |
 
 Giá, phí giao nhận, ưu đãi và điều kiện đổi trả được đối chiếu theo đơn đã xác nhận. Kênh trực tuyến tiếp nhận 24/7 không đồng nghĩa có nhân viên hỗ trợ liên tục.
 
-### 1.2.2. Kênh tiếp nhận và hỗ trợ sau mua
+#### 1.2.2. Kênh tiếp nhận và hỗ trợ sau mua
 
-| **Kênh tiếp nhận** | **Thông tin liên hệ** | **Thời gian** | **Phạm vi** |
+| Kênh tiếp nhận | Thông tin liên hệ | Thời gian | Phạm vi |
 | --- | --- | --- | --- |
 | Hotline PANCARE | 1800 6868 86 | 08:00–17:00 hằng ngày | Tra cứu, giao nhận, đổi trả, hoàn tiền, khiếu nại và báo sự cố sản phẩm. |
 | Email PANCARE | pancare.support@example.com | Tiếp nhận 24/7 | Mọi yêu cầu hậu mãi, chứng từ và phản ánh của khách hàng. |
@@ -103,9 +109,11 @@ Giá, phí giao nhận, ưu đãi và điều kiện đổi trả được đố
 
 Khi gửi yêu cầu qua kênh hỗ trợ của nhân viên, khách cung cấp tên và phương thức liên hệ, mã đơn nếu có, tên sản phẩm, nội dung phản ánh và mong muốn xử lý; kèm ảnh/chứng từ nếu có. CSKH cấp mã yêu cầu, xác nhận đơn vị phụ trách và mốc cập nhật. Không yêu cầu khách liên hệ nhiều bộ phận khác nhau để tự giải quyết cùng một sự cố.
 
-### 1.2.3. Thời hạn phản hồi và xử lý
+Với phản ánh lỗi hàng thông thường, hồ sơ ban đầu ưu tiên mã đơn, số điện thoại nhận hàng, tên sản phẩm và ảnh lỗi nếu có; video khui hàng là chứng cứ bổ sung nếu có. Không yêu cầu lại dữ liệu đã có; nếu thiếu, chỉ đề nghị bổ sung dữ kiện cần xác minh, không từ chối tiếp nhận vì thiếu ảnh, video hoặc hóa đơn giấy. Dữ liệu cá nhân chỉ gửi qua kênh bảo mật đã xác minh.
 
-| **Loại yêu cầu** | **Phản hồi của nhân viên** | **Thời gian xử lý/cập nhật** |
+#### 1.2.3. Thời hạn phản hồi và xử lý
+
+| Loại yêu cầu | Phản hồi của nhân viên | Thời gian xử lý/cập nhật |
 | --- | --- | --- |
 | Nghi mất an toàn sản phẩm, dị vật, mốc, dấu hiệu ảnh hưởng sức khỏe | Ưu tiên ngay trong giờ phục vụ; ngoài giờ, ca trực xử lý nếu có, nếu không thì ưu tiên đầu ca kế tiếp. | Đánh giá ban đầu trong 2 giờ phục vụ; cập nhật phương án trong 24 giờ kể từ khi nhân viên tiếp nhận. |
 | Hàng tươi/lạnh hư hỏng, thất lạc hoặc sai thiếu nghiêm trọng | Trong 2 giờ phục vụ | Tối đa 3 ngày làm việc; cập nhật mỗi ngày nếu chưa xong |
@@ -115,11 +123,13 @@ Khi gửi yêu cầu qua kênh hỗ trợ của nhân viên, khách cung cấp t
 | Hoàn tiền, sai phí | Trong 8 giờ phục vụ | Xác minh/phê duyệt theo Mục 3.6; nhận tiền theo phương thức hoàn |
 | Khiếu nại | Trong 8 giờ phục vụ | Theo Mục 4.2.3 |
 
-Giờ phục vụ: 08:00–17:00 hằng ngày (giờ Việt Nam), theo lịch trực mô hình. Một ngày làm việc tương ứng 9 giờ phục vụ; giờ liên tục tính cả ngoài ca. Mốc xử lý tính từ khi tiếp nhận, trừ trường hợp quy định rõ tính từ khi đủ dữ liệu, nhận hàng hoặc phê duyệt. Yêu cầu ngoài ca được tính giờ phục vụ từ 08:00 ngày kế tiếp, trừ khi có ca trực được xác nhận. Sự cố an toàn được ưu tiên; khách không chờ phản hồi để thực hiện biện pháp an toàn hoặc tìm trợ giúp y tế. Phản hồi là xác nhận của nhân viên, không phải tin tự động. Nếu thiếu thông tin hoặc cần chuyên môn, thông báo lý do, bước tiếp theo và mốc cập nhật; không tự động đóng hồ sơ hay kéo dài nghĩa vụ pháp luật. Khi nhiều nhóm cùng áp dụng, ưu tiên mốc phản hồi ngắn nhất.
+Giờ phục vụ: 08:00–17:00 hằng ngày (giờ Việt Nam), theo lịch trực đã được phê duyệt. Một ngày làm việc tương ứng 9 giờ phục vụ; giờ liên tục tính cả ngoài ca. Mốc xử lý tính từ khi tiếp nhận, trừ trường hợp quy định rõ tính từ khi đủ dữ liệu, nhận hàng hoặc phê duyệt. Yêu cầu ngoài ca được tính giờ phục vụ từ 08:00 ngày kế tiếp, trừ khi có ca trực được xác nhận. Sự cố an toàn được ưu tiên; khách không chờ phản hồi để thực hiện biện pháp an toàn hoặc tìm trợ giúp y tế. Phản hồi là xác nhận của nhân viên, không phải tin tự động. Nếu thiếu thông tin hoặc cần chuyên môn, thông báo lý do, bước tiếp theo và mốc cập nhật; không tự động đóng hồ sơ hay kéo dài nghĩa vụ pháp luật. Khi nhiều nhóm cùng áp dụng, ưu tiên mốc phản hồi ngắn nhất.
 
-### 1.2.4. Phân nhóm chức năng hỗ trợ hậu mãi
+Khi hệ thống có chức năng chuyển tiếp được xác nhận, CSKH chủ động liên hệ theo giờ phục vụ và mốc của nhóm yêu cầu. Chỉ thông báo hồ sơ đã chuyển, đã được ưu tiên hoặc đã có kết quả khi có xác nhận thực tế; không hứa tất cả yêu cầu được xử lý trong 1–2 ngày hoặc viện lý do quá tải khi chưa có căn cứ. Nếu chưa tích hợp chuyển tiếp, chỉ rõ vị trí hỗ trợ trên kênh đã mua hoặc kênh liên hệ được xác minh.
 
-| **Nhóm chức năng** | **Yêu cầu thuộc nhóm** | **Đơn vị xử lý chính** | **Tra cứu** |
+#### 1.2.4. Phân nhóm chức năng hỗ trợ hậu mãi
+
+| Nhóm chức năng | Yêu cầu thuộc nhóm | Đơn vị xử lý chính | Tra cứu |
 | --- | --- | --- | --- |
 | Theo dõi đơn và giao nhận | Tra cứu, giao trễ, thất lạc, đổi địa chỉ, kiểm hàng, giao sai/thiếu. | CSKH – kho vận | 2.1–2.3 |
 | Phí, thanh toán và ưu đãi | Phí giao, COD thu sai, ưu đãi, voucher, quà tặng. | CSKH – kinh doanh – kế toán | 2.2–2.3; 3.6–3.7 |
@@ -132,11 +142,11 @@ Giờ phục vụ: 08:00–17:00 hằng ngày (giờ Việt Nam), theo lịch tr
 
 Một yêu cầu có thể liên quan nhiều nhóm; CSKH tiếp nhận một lần và phối hợp các bộ phận, ưu tiên an toàn sản phẩm trước. Khách theo dõi bằng cùng mã yêu cầu.
 
-## 1.3. PHÂN LOẠI SẢN PHẨM VÀ ĐẶC TÍNH HẬU MÃI
+### 1.3. PHÂN LOẠI SẢN PHẨM VÀ ĐẶC TÍNH HẬU MÃI
 
-### 1.3.1. Danh mục 10 nhóm sản phẩm
+#### 1.3.1. Danh mục 10 nhóm sản phẩm
 
-| **Lĩnh vực** | **Nhóm sản phẩm** | **Sản phẩm thuộc phạm vi** | **Đặc tính cần lưu ý** |
+| Lĩnh vực | Nhóm sản phẩm | Sản phẩm thuộc phạm vi | Đặc tính cần lưu ý |
 | --- | --- | --- | --- |
 | Nông nghiệp | Giống cây trồng | Giống lúa, ngô, rau quả và giống hoa dạng hạt đóng gói. | Chỉ tiêu giống, lô, hạn, nảy mầm và gieo trồng. |
 | Nông nghiệp | Gạo đóng gói | Gạo thành phẩm đóng gói. | Ẩm, côn trùng, rách bao, hạn và lô. |
@@ -153,9 +163,9 @@ Danh mục phản ánh phạm vi hậu mãi của PANCARE, không đồng nghĩa
 
 Cách tra cứu: xác định nhóm sản phẩm tại Mục 1.3.1, sau đó đối chiếu bảng dưới đây và các mục chính sách tương ứng. Không cần lập bộ chính sách độc lập cho từng sản phẩm.
 
-### 1.3.2. Phân nhóm theo đặc tính bảo quản và xử lý sau mua
+#### 1.3.2. Phân nhóm theo đặc tính bảo quản và xử lý sau mua
 
-| **Nhóm xử lý** | **Sản phẩm** | **Nguyên tắc hậu mãi** |
+| Nhóm xử lý | Sản phẩm | Nguyên tắc hậu mãi |
 | --- | --- | --- |
 | Giống cây trồng cần hỗ trợ kỹ thuật | Giống lúa, ngô, rau quả, hoa dạng hạt. | Ưu tiên giữ mẫu, số lô, thông tin gieo trồng; đánh giá kỹ thuật độc lập theo từng giống. Tra cứu: 3.1.3; 3.2; 3.4.2. |
 | Hàng khô và đóng gói | Gạo, hạt dinh dưỡng, trái cây sấy, cà phê, bánh kẹo và thực phẩm ngọt không cần chuỗi lạnh. | Kiểm tra độ kín, hạn dùng, bao bì; đổi ý trong 3 ngày nếu đủ điều kiện theo Mục 3.4. Tra cứu: 3.1.3; 3.2; 3.4.2–3.4.3. |
@@ -165,17 +175,17 @@ Cách tra cứu: xác định nhóm sản phẩm tại Mục 1.3.1, sau đó đ�
 
 Áp dụng chính sách chung về tiếp nhận, giao nhận, đổi trả, hoàn tiền và khiếu nại cho toàn bộ danh mục. Quy định riêng theo nhóm hàng được ưu tiên khi xác định điều kiện bảo quản, chất lượng, thời hạn phản ánh và thu hồi. Nếu nhãn yêu cầu bảo quản lạnh, áp dụng nhóm lạnh thay cho nhóm hàng khô; không áp dụng đổi ý thông thường.
 
-# PHẦN 2 – THEO DÕI ĐƠN HÀNG VÀ GIAO NHẬN
+## PHẦN 2 – THEO DÕI ĐƠN HÀNG VÀ GIAO NHẬN
 
-## 2.1. THEO DÕI, THAY ĐỔI VÀ HỦY ĐƠN ĐÃ XÁC NHẬN
+### 2.1. THEO DÕI, THAY ĐỔI VÀ HỦY ĐƠN ĐÃ XÁC NHẬN
 
-### 2.1.1. Tra cứu tình trạng đơn hàng
+#### 2.1.1. Tra cứu tình trạng đơn hàng
 
 Khách tra cứu bằng mã đơn/mã vận đơn tại kênh đã mua hoặc liên hệ CSKH. Nhân viên xác thực quyền liên hệ, kiểm tra trạng thái và mốc giao dự kiến, không cung cấp thông tin đơn cho người không có quyền.
 
 Nếu mất mã đơn/hóa đơn, cung cấp số điện thoại hoặc email đặt hàng, ngày mua gần đúng, sản phẩm và số tiền; CSKH xác thực trước khi tra cứu. Nếu đã thanh toán nhưng chưa có đơn, hoặc bị trừ tiền hai lần, gửi mã giao dịch, thời điểm và số tiền qua kênh bảo mật; không thanh toán lại khi chưa đối soát. Kế toán xác minh, khôi phục đơn nếu khách đồng ý hoặc hoàn khoản thu thừa/không có đơn theo Mục 3.6.
 
-| **Trạng thái** | **Ý nghĩa và hướng hỗ trợ** |
+| Trạng thái | Ý nghĩa và hướng hỗ trợ |
 | --- | --- |
 | Đã xác nhận | Đơn đã được tiếp nhận; kiểm tra thông tin và mốc dự kiến. |
 | Đang chuẩn bị | Kho đang chuẩn bị/đóng gói; kiểm tra khả năng thay đổi thông tin. |
@@ -185,9 +195,9 @@ Nếu mất mã đơn/hóa đơn, cung cấp số điện thoại hoặc email �
 | Đã giao | Đối chiếu bằng chứng bàn giao nếu khách chưa nhận hoặc nhận sai/thiếu. |
 | Đang hoàn về/đã hoàn về | Xác minh hàng hoàn, lý do và phương án giao lại hoặc hoàn tiền. |
 
-### 2.1.2. Thay đổi thông tin giao hàng, lịch nhận và hủy đơn
+#### 2.1.2. Thay đổi thông tin giao hàng, lịch nhận và hủy đơn
 
-| **Yêu cầu** | **Trước khi bàn giao vận chuyển** | **Sau khi bàn giao vận chuyển** |
+| Yêu cầu | Trước khi bàn giao vận chuyển | Sau khi bàn giao vận chuyển |
 | --- | --- | --- |
 | Đổi địa chỉ/số điện thoại | CSKH xác thực và kiểm tra khả năng cập nhật; thông báo kết quả và phí nếu có trước khi thực hiện. | Kho vận kiểm tra khả năng chuyển hướng; chỉ thực hiện khi đối tác chấp nhận và khách đồng ý phí phát sinh hợp lệ. |
 | Đổi lịch nhận/giao lại | Xác nhận lịch có thể phục vụ và điều kiện bảo quản. | Kiểm tra khả năng giao lại, tránh giữ hàng tươi/lạnh quá giới hạn bảo quản. |
@@ -195,13 +205,13 @@ Nếu mất mã đơn/hóa đơn, cung cấp số điện thoại hoặc email �
 
 Không thu phí do lỗi bên bán/đối tác vận chuyển. Khi đơn không thể tiếp tục giao do điều kiện bảo quản hoặc lỗi doanh nghiệp, CSKH ưu tiên phương án thay thế phù hợp hoặc hoàn khoản đã thu.
 
-## 2.2. ĐỐI SOÁT PHÍ VÀ XỬ LÝ PHÁT SINH GIAO NHẬN
+### 2.2. ĐỐI SOÁT PHÍ VÀ XỬ LÝ PHÁT SINH GIAO NHẬN
 
-### 2.2.1. Đối soát phí trên đơn đã xác nhận
+#### 2.2.1. Đối soát phí trên đơn đã xác nhận
 
 PANCARE không báo giá giao hàng cho đơn mới. Khi có sai lệch, đối chiếu phí giao, phí COD, khoản trả trước và ưu đãi đã xác nhận trên đơn với số tiền thực thu.
 
-| **Tình huống** | **Hướng xử lý** | **Trách nhiệm chi phí** |
+| Tình huống | Hướng xử lý | Trách nhiệm chi phí |
 | --- | --- | --- |
 | Thu sai phí hoặc COD | Đối chiếu chứng từ và khoản thực thu. | Hoàn phần thu thừa sau xác minh. |
 | Giao lại do lỗi bên bán/vận chuyển | Bố trí giao lại hoặc phương án phù hợp. | Khách không chịu phí phát sinh. |
@@ -209,23 +219,25 @@ PANCARE không báo giá giao hàng cho đơn mới. Khi có sai lệch, đối 
 
 Không thu thêm phí do lỗi bên bán hoặc đối tác vận chuyển. Phí gửi trả và giao hàng thay thế được xử lý theo chính sách đổi trả tại Mục 3.5.
 
-### 2.2.2. Xử lý giao trễ và điều kiện bảo quản khi giao lại
+#### 2.2.2. Xử lý giao trễ và điều kiện bảo quản khi giao lại
 
 Đối chiếu thời gian giao đã xác nhận trên đơn; xử lý giao trễ theo Mục 2.3.2. Khi giao lại hàng tươi/lạnh, phải duy trì điều kiện bảo quản theo nhãn; không giao lại nếu không bảo đảm an toàn.
 
-### 2.2.3. Xử lý ưu đãi phí giao đã xác nhận
+#### 2.2.3. Xử lý ưu đãi phí giao đã xác nhận
 
 Nếu khách không được hưởng ưu đãi phí giao đã xác nhận, CSKH đối chiếu điều kiện chương trình và chứng từ. Khi xác minh thu sai, hoàn phần chênh lệch theo chính sách hoàn tiền.
 
-### 2.2.4. Xử lý bao bì và phí phát sinh
+Mục này chỉ áp dụng cho ưu đãi đã xác nhận của đơn cụ thể; không quy định biểu phí, ngưỡng giá trị đơn, khối lượng hay mức hỗ trợ cước cho đơn mới. Không mặc định mua lần thứ hai được miễn phí giao. Trường hợp hỏi ưu đãi cho lần mua tiếp theo, hướng dẫn kiểm tra chính sách tại kênh bán; nếu đã có đơn xác nhận, tra cứu ưu đãi ghi nhận trên đơn để đối soát.
+
+#### 2.2.4. Xử lý bao bì và phí phát sinh
 
 Không thu phí đóng gói lại hoặc giao lại do lỗi bên bán. Hướng dẫn xử lý bao bì hư hỏng và hàng nghi mất an toàn tại Mục 2.3 và 3.3.
 
-## 2.3. KIỂM HÀNG, NHẬN HÀNG VÀ SỰ CỐ GIAO NHẬN
+### 2.3. KIỂM HÀNG, NHẬN HÀNG VÀ SỰ CỐ GIAO NHẬN
 
-### 2.3.1. Kiểm tra khi nhận hàng
+#### 2.3.1. Kiểm tra khi nhận hàng
 
-| **Nội dung kiểm tra** | **Hướng dẫn khách hàng** |
+| Nội dung kiểm tra | Hướng dẫn khách hàng |
 | --- | --- |
 | Thông tin đơn và phí | Đối chiếu mã đơn, số kiện, tên người nhận và số tiền phải thu với đơn đã xác nhận. |
 | Bao bì bên ngoài | Kiểm tra móp, rách, ướt, rò rỉ, bể vỡ và tem niêm phong. |
@@ -233,9 +245,9 @@ Không thu phí đóng gói lại hoặc giao lại do lỗi bên bán. Hướng
 | Hàng tươi/lạnh | Kiểm tra tình trạng dập, héo, rò, dấu hiệu rã đông; bảo quản ngay theo nhãn, không sử dụng khi nghi mất an toàn. |
 | Bằng chứng | Giữ bao bì, nhãn lô và chứng từ; chụp ảnh hoặc quay video nếu có và an toàn. Không có video không làm mất quyền phản ánh. |
 
-### 2.3.2. Khi giao sai, thiếu, trễ hoặc hư hỏng
+#### 2.3.2. Khi giao sai, thiếu, trễ hoặc hư hỏng
 
-| **Tình huống** | **Khách cần làm** | **Doanh nghiệp hỗ trợ** |
+| Tình huống | Khách cần làm | Doanh nghiệp hỗ trợ |
 | --- | --- | --- |
 | Giao trễ/chưa giao | Gửi mã đơn; xác nhận mốc dự kiến. | Tra soát, cập nhật thời gian; nếu không thể giao, xử lý giao lại hoặc hoàn theo điều kiện. |
 | Hệ thống báo đã giao nhưng chưa nhận | Xác nhận chưa nhận và cung cấp mã đơn. | Kiểm tra bằng chứng bàn giao; nếu xác minh thất lạc/giao nhầm, giao bù hoặc hoàn. |
@@ -244,19 +256,19 @@ Không thu phí đóng gói lại hoặc giao lại do lỗi bên bán. Hướng
 | Thu sai tiền/COD | Gửi số tiền đã trả và chứng từ nếu có. | Đối soát và xử lý khoản thu sai theo Mục 2.2.1 và 3.6. |
 | Giao nhiều kiện hoặc nhiều lần; thiếu một kiện | Đối chiếu số kiện và mã vận đơn từng kiện; báo kiện chưa nhận. | Kiểm tra lịch giao từng kiện; nếu thất lạc, giao bù hoặc hoàn phần thiếu; không thu thêm phí do lỗi bên bán. |
 
-### 2.3.3. Từ chối nhận hàng
+#### 2.3.3. Từ chối nhận hàng
 
 Nếu hàng có dấu hiệu hư hỏng, sai đơn, phí không đúng hoặc không bảo đảm an toàn, khách ghi nhận với người giao nếu có thể và liên hệ CSKH. Bên bán xác minh và không thu phí do lỗi của mình/đối tác. Nếu từ chối vì đổi ý trước khi nhận, xem xét điều kiện hủy đơn tại Mục 2.1.2 và chi phí hợp lệ đã xác nhận; không tự động phạt. Đơn COD chưa thanh toán không phát sinh khoản hoàn tiền COD; khoản đã trả trước được đối chiếu.
 
-# PHẦN 3 – CHÍNH SÁCH HỖ TRỢ SAU KHI NHẬN HÀNG
+## PHẦN 3 – CHÍNH SÁCH HỖ TRỢ SAU KHI NHẬN HÀNG
 
-## 3.1. HỖ TRỢ CHẤT LƯỢNG, SỬ DỤNG VÀ BẢO QUẢN
+### 3.1. HỖ TRỢ CHẤT LƯỢNG, SỬ DỤNG VÀ BẢO QUẢN
 
-### 3.1.1. Phạm vi hỗ trợ
+#### 3.1.1. Phạm vi hỗ trợ
 
 Thực phẩm, nông sản và giống cây trồng không mặc định áp dụng bảo hành sửa chữa như hàng điện tử. PANCARE tiếp nhận phản ánh về chất lượng, quy cách, bao bì, nhãn, hạn sử dụng, điều kiện bảo quản và chỉ tiêu giống. Sản phẩm có cam kết bảo hành hoặc hỗ trợ kỹ thuật riêng áp dụng theo nhãn, chứng từ và cam kết hợp lệ của bên bán/đơn vị sản xuất.
 
-| **Trường hợp** | **Quyền lợi sau mua** |
+| Trường hợp | Quyền lợi sau mua |
 | --- | --- |
 | Sản phẩm sai quy cách, lỗi chất lượng do bên bán/nhà sản xuất | Được xác minh, đổi, giao bù, hoàn tiền hoặc biện pháp khắc phục phù hợp; bên có trách nhiệm chịu chi phí. |
 | Sản phẩm có cam kết chất lượng/bảo hành riêng | Được hỗ trợ trong phạm vi và thời hạn cam kết; không giảm quyền hợp pháp. |
@@ -264,38 +276,38 @@ Thực phẩm, nông sản và giống cây trồng không mặc định áp d�
 | Lỗi phát sinh do bảo quản, sử dụng không đúng hướng dẫn | Tiếp nhận và xác minh nguyên nhân; không cam kết đổi/hoàn miễn phí nếu xác minh không thuộc trách nhiệm bên bán. |
 | Nghi mất an toàn sản phẩm | Ưu tiên tiếp nhận ngay, chuyển bộ phận chất lượng; hướng dẫn tại Mục 3.3. |
 
-### 3.1.2. Thông tin cần cung cấp khi yêu cầu hỗ trợ
+#### 3.1.2. Thông tin cần cung cấp khi yêu cầu hỗ trợ
 
 Khách cung cấp tên sản phẩm, mã đơn hoặc chứng từ mua (nếu có), tình trạng lỗi, thời điểm phát hiện, số lô/hạn sử dụng và điều kiện bảo quản; giữ nhãn, bao bì và mẫu nếu an toàn.
 
 Bộ phận chất lượng hoặc kỹ thuật đánh giá; CSKH thông báo kết quả, căn cứ, phương án và chi phí (nếu có). Nếu cần lấy mẫu, doanh nghiệp hướng dẫn hoặc bố trí thu hồi; không yêu cầu khách tự mua dịch vụ kiểm nghiệm để được tiếp nhận. Xem Mục 3.2 về từng nhóm sản phẩm, Mục 3.3 khi nghi mất an toàn và Mục 3.4–3.6 khi cần đổi trả hoặc hoàn tiền.
 
-### 3.1.3. Hướng dẫn bảo quản sản phẩm sau mua
+#### 3.1.3. Hướng dẫn bảo quản sản phẩm sau mua
 
 Kiểm tra hạn sử dụng, nhãn và tình trạng bao bì khi nhận. Luôn tuân thủ nhiệt độ, điều kiện bảo quản và thời gian sử dụng sau mở bao bì ghi trên sản phẩm; hướng dẫn dưới đây là nguyên tắc chung theo đặc tính nhóm hàng. Không sử dụng sản phẩm đã quá hạn hoặc có dấu hiệu nghi mất an toàn.
 
 Không đặt hạn sử dụng chung cho cả nhóm hàng. Khi nhãn hoặc hướng dẫn chính thức của sản phẩm có yêu cầu nghiêm ngặt hơn, ưu tiên yêu cầu đó; nếu nhãn thiếu hoặc không rõ, liên hệ CSKH trước khi sử dụng.
 
-| **Nhóm sản phẩm** | **Bảo quản khi chưa mở hoặc mới nhận** | **Sau mở bao bì hoặc trong quá trình sử dụng** |
+| Nhóm sản phẩm | Bảo quản khi chưa mở hoặc mới nhận | Sau mở bao bì hoặc trong quá trình sử dụng |
 | --- | --- | --- |
-| **Giống cây trồng** | Nơi khô, mát, tránh nắng, nhiệt, ẩm; giữ nguyên bao bì và nhãn lô theo hướng dẫn giống. | Đóng kín phần hạt chưa gieo theo hướng dẫn; dùng theo hạn và thời vụ. Tách khỏi thực phẩm, hóa chất; không dùng làm thức ăn. |
-| **Gạo đóng gói** | Nơi khô, thoáng, tránh ẩm, nắng và côn trùng; không đặt sát nền ẩm. | Dùng thùng/hộp sạch, khô, kín; tránh trộn gạo mới với gạo cũ chưa kiểm tra; giữ thông tin lô. |
-| **Nông sản và hoa tươi** | Rau quả: phân loại, tránh dập và nhiệt; bảo quản theo loại và nhãn. Hoa: nơi thoáng mát, tránh nắng. | Rau đã cắt/gọt cần đậy kín và làm lạnh ở 4°C hoặc thấp hơn; tránh tiếp xúc thực phẩm sống. Hoa: cắt gốc, dùng bình nước sạch, thay nước; không dùng hoa trang trí làm thực phẩm. |
-| **Tôm đông lạnh** | Chuyển ngay vào ngăn đông ở −18°C hoặc thấp hơn nếu nhãn không yêu cầu mức nghiêm ngặt hơn; giữ kín. | Rã đông trong ngăn mát; chứa riêng để tránh rò dịch sang thực phẩm khác. Chế biến theo nhãn, không tự cấp đông lại hàng nghi mất an toàn. |
-| **Cá tra và nghêu** | Hàng đông lạnh: −18°C hoặc thấp hơn; hàng mát: theo nhãn, ngăn mát không quá 4°C nếu phù hợp. | Rã đông an toàn trong ngăn mát; dùng dụng cụ riêng cho thực phẩm sống, chế biến theo chỉ dẫn. |
-| **Rau củ phối chế lạnh/đông lạnh** | Giữ đúng trạng thái lạnh/đông lạnh ghi trên nhãn. Hàng đông lạnh: −18°C hoặc thấp hơn; hàng mát: không quá 4°C khi phù hợp. | Chỉ lấy lượng cần dùng; đóng kín phần còn lại theo nhãn. Nếu nhãn yêu cầu chế biến trước ăn, không dùng trực tiếp. |
-| **Hạt dinh dưỡng và trái cây sấy** | Nơi khô, mát, tránh ánh sáng, ẩm và nhiệt; giữ niêm phong. | Đóng kín túi/hũ sau mỗi lần dùng; dùng dụng cụ sạch, khô. Không sử dụng nếu phát hiện mốc, côn trùng hoặc mùi bất thường. |
-| **Nước mắm** | Đặt chai thẳng đứng, nơi khô thoáng, tránh nắng và nguồn nhiệt; bảo quản đúng nhãn. | Đậy nắp ngay sau dùng; không để nước hoặc dụng cụ bẩn lẫn vào chai; giữ theo hướng dẫn sau mở. |
-| **Cà phê** | Giữ túi/hộp kín, nơi khô, mát, tránh ánh sáng và mùi mạnh. | Đóng kín sau mỗi lần lấy; dùng dụng cụ khô, sạch; hạn chế mở nhiều lần và tiếp xúc không khí, ẩm. |
-| **Bánh kẹo và thực phẩm ngọt đóng gói** | Nơi khô, mát, tránh nắng, nhiệt, ẩm và va đập; loại cần lạnh giữ đúng nhãn. | Đóng kín sau khi mở nếu chưa dùng hết; tuân thủ hạn sau mở; kiểm tra thành phần dị ứng và dấu hiệu bất thường. |
+| Giống cây trồng | Nơi khô, mát, tránh nắng, nhiệt, ẩm; giữ nguyên bao bì và nhãn lô theo hướng dẫn giống. | Đóng kín phần hạt chưa gieo theo hướng dẫn; dùng theo hạn và thời vụ. Tách khỏi thực phẩm, hóa chất; không dùng làm thức ăn. |
+| Gạo đóng gói | Nơi khô, thoáng, tránh ẩm, nắng và côn trùng; không đặt sát nền ẩm. | Dùng thùng/hộp sạch, khô, kín; tránh trộn gạo mới với gạo cũ chưa kiểm tra; giữ thông tin lô. |
+| Nông sản và hoa tươi | Rau quả: phân loại, tránh dập và nhiệt; bảo quản theo loại và nhãn. Hoa: nơi thoáng mát, tránh nắng. | Rau đã cắt/gọt cần đậy kín và làm lạnh ở 4°C hoặc thấp hơn; tránh tiếp xúc thực phẩm sống. Hoa: cắt gốc, dùng bình nước sạch, thay nước; không dùng hoa trang trí làm thực phẩm. |
+| Tôm đông lạnh | Chuyển ngay vào ngăn đông ở −18°C hoặc thấp hơn nếu nhãn không yêu cầu mức nghiêm ngặt hơn; giữ kín. | Rã đông trong ngăn mát; chứa riêng để tránh rò dịch sang thực phẩm khác. Chế biến theo nhãn, không tự cấp đông lại hàng nghi mất an toàn. |
+| Cá tra và nghêu | Hàng đông lạnh: −18°C hoặc thấp hơn; hàng mát: theo nhãn, ngăn mát không quá 4°C nếu phù hợp. | Rã đông an toàn trong ngăn mát; dùng dụng cụ riêng cho thực phẩm sống, chế biến theo chỉ dẫn. |
+| Rau củ phối chế lạnh/đông lạnh | Giữ đúng trạng thái lạnh/đông lạnh ghi trên nhãn. Hàng đông lạnh: −18°C hoặc thấp hơn; hàng mát: không quá 4°C khi phù hợp. | Chỉ lấy lượng cần dùng; đóng kín phần còn lại theo nhãn. Nếu nhãn yêu cầu chế biến trước ăn, không dùng trực tiếp. |
+| Hạt dinh dưỡng và trái cây sấy | Nơi khô, mát, tránh ánh sáng, ẩm và nhiệt; giữ niêm phong. | Đóng kín túi/hũ sau mỗi lần dùng; dùng dụng cụ sạch, khô. Không sử dụng nếu phát hiện mốc, côn trùng hoặc mùi bất thường. |
+| Nước mắm | Đặt chai thẳng đứng, nơi khô thoáng, tránh nắng và nguồn nhiệt; bảo quản đúng nhãn. | Đậy nắp ngay sau dùng; không để nước hoặc dụng cụ bẩn lẫn vào chai; giữ theo hướng dẫn sau mở. |
+| Cà phê | Giữ túi/hộp kín, nơi khô, mát, tránh ánh sáng và mùi mạnh. | Đóng kín sau mỗi lần lấy; dùng dụng cụ khô, sạch; hạn chế mở nhiều lần và tiếp xúc không khí, ẩm. |
+| Bánh kẹo và thực phẩm ngọt đóng gói | Nơi khô, mát, tránh nắng, nhiệt, ẩm và va đập; loại cần lạnh giữ đúng nhãn. | Đóng kín sau khi mở nếu chưa dùng hết; tuân thủ hạn sau mở; kiểm tra thành phần dị ứng và dấu hiệu bất thường. |
 
 Không để thực phẩm cần làm lạnh ở nhiệt độ phòng quá 2 giờ (quá 1 giờ nếu nhiệt độ môi trường trên 32°C). Khi nghi hỏng, mất chuỗi lạnh, có mốc, dị vật hoặc rò rỉ: ngừng sử dụng, cách ly an toàn và thực hiện Mục 3.3. Không nếm thử để kiểm tra. Việc bảo quản không đúng chỉ ảnh hưởng quyền lợi khi có kết quả xác minh nguyên nhân, không phải lý do tự động từ chối tiếp nhận.
 
-Thông tin bảo quản: [<u>FDA – bảo quản thực phẩm an toàn</u>](https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely); [<u>CDC – phòng ngừa ngộ độc thực phẩm</u>](https://www.cdc.gov/food-safety/prevention/); [<u>Bibica – hướng dẫn dùng và bảo quản</u>](https://www.bibica.com.vn/banh-quasure-light-laycake-com-hg-126g-2-52kg)
+Thông tin bảo quản: FDA – bảo quản thực phẩm an toàn; CDC – phòng ngừa ngộ độc thực phẩm; Bibica – hướng dẫn dùng và bảo quản
 
-## 3.2. HỖ TRỢ CHẤT LƯỢNG THEO NHÓM SẢN PHẨM
+### 3.2. HỖ TRỢ CHẤT LƯỢNG THEO NHÓM SẢN PHẨM
 
-| **Nhóm** | **Bằng chứng xác minh (nếu có)** | **Thu hồi và phương án phù hợp** |
+| Nhóm | Bằng chứng xác minh (nếu có) | Thu hồi và phương án phù hợp |
 | --- | --- | --- |
 | Giống cây trồng | Tên giống, lô, hạn dùng, ngày gieo, mẫu còn lại, phương pháp, đất, nước, thời tiết và điều kiện lưu giống. | Kỹ thuật đối chiếu chỉ tiêu, quy cách và thời điểm thử nghiệm; lấy mẫu lô chưa gieo nếu cần, tư vấn kỹ thuật hoặc đổi/hoàn phần lỗi đã xác nhận. Không kết luận năng suất/nảy mầm từ ảnh. |
 | Gạo đóng gói | Ảnh bao, lô, hạn, dấu côn trùng, mùi, điều kiện lưu kho và bảo quản sau nhận. | Kho và bộ phận chất lượng kiểm tra lô, mẫu, bao bì; thu hồi nếu an toàn và cần; đổi/giao bù/hoàn phần bị ảnh hưởng; nghi mốc hoặc nhiễm bẩn chuyển bộ phận chất lượng ngay. |
@@ -310,35 +322,35 @@ Thông tin bảo quản: [<u>FDA – bảo quản thực phẩm an toàn</u>](ht
 
 Quy cách bảo quản, điều kiện sử dụng và thông tin trên nhãn của từng sản phẩm được ưu tiên. Không suy đoán nhiệt độ, chỉ tiêu giống hoặc hạn sử dụng chung cho cả ngành hàng. Phản ánh đã mở bao bì, phát hiện lỗi muộn hoặc không có video vẫn được tiếp nhận và xác minh.
 
-## 3.3. AN TOÀN SẢN PHẨM VÀ THU HỒI
+### 3.3. AN TOÀN SẢN PHẨM VÀ THU HỒI
 
-### 3.3.1. Khi phát hiện dấu hiệu mất an toàn
+#### 3.3.1. Khi phát hiện dấu hiệu mất an toàn
 
 Nếu có mốc, dị vật, mùi ôi bất thường, dấu hiệu mất chuỗi lạnh nghiêm trọng, nhãn sai gây nguy cơ dị ứng hoặc ảnh hưởng sức khỏe: ngừng sử dụng ngay; không nếm thử hoặc tái cấp đông để sử dụng. Tách sản phẩm khỏi thực phẩm khác, giữ mẫu và bao bì nếu an toàn. Nếu có triệu chứng, liên hệ cơ sở y tế; nếu nghiêm trọng, tìm trợ giúp y tế khẩn cấp.
 
-### 3.3.2. Báo sự cố và tiếp nhận khẩn cấp
+#### 3.3.2. Báo sự cố và tiếp nhận khẩn cấp
 
-| **Nội dung** | **Khách hàng thực hiện** | **PANCARE và đơn vị chịu trách nhiệm** |
+| Nội dung | Khách hàng thực hiện | PANCARE và đơn vị chịu trách nhiệm |
 | --- | --- | --- |
-| 1\. Báo ngay sự cố | Gọi 1800 6868 86 trong giờ hotline hoặc gửi pancare.support@example.com (24/7), tiêu đề AN TOÀN SẢN PHẨM – KHẨN. Cung cấp tên sản phẩm, số lô, hạn dùng, nơi mua, dấu hiệu, thời điểm và ảnh nếu có. Không trì hoãn vì thiếu mã đơn. | Tiếp nhận ưu tiên; nhân viên xác nhận ngay trong giờ phục vụ hoặc ca trực đã xác nhận; nếu không có ca trực, ưu tiên đầu ca kế tiếp. Chuyển bộ phận chất lượng; đánh giá ban đầu trong 2 giờ phục vụ. |
-| 2\. Kiểm soát nguy cơ | Thực hiện hướng dẫn tại Mục 3.3.1; không tự gửi trả hàng nghi mất an toàn. | Cập nhật phương án ban đầu trong 24 giờ kể từ khi nhân viên tiếp nhận; hướng dẫn bảo quản, lấy mẫu hoặc thu hồi phù hợp. |
-| 3\. Thu hồi và thông báo | Bàn giao mẫu/hàng theo hướng dẫn, lưu chứng từ; theo dõi bằng mã yêu cầu. | Đơn vị có trách nhiệm thực hiện cảnh báo, thu hồi, xử lý và chi phí theo nghĩa vụ pháp luật; thông báo quyền lợi khách hàng. |
+| 1. Báo ngay sự cố | Gọi 1800 6868 86 trong giờ hotline hoặc gửi pancare.support@example.com (24/7), tiêu đề AN TOÀN SẢN PHẨM – KHẨN. Cung cấp tên sản phẩm, số lô, hạn dùng, nơi mua, dấu hiệu, thời điểm và ảnh nếu có. Không trì hoãn vì thiếu mã đơn. | Tiếp nhận ưu tiên; nhân viên xác nhận ngay trong giờ phục vụ hoặc ca trực đã xác nhận; nếu không có ca trực, ưu tiên đầu ca kế tiếp. Chuyển bộ phận chất lượng; đánh giá ban đầu trong 2 giờ phục vụ. |
+| 2. Kiểm soát nguy cơ | Thực hiện hướng dẫn tại Mục 3.3.1; không tự gửi trả hàng nghi mất an toàn. | Cập nhật phương án ban đầu trong 24 giờ kể từ khi nhân viên tiếp nhận; hướng dẫn bảo quản, lấy mẫu hoặc thu hồi phù hợp. |
+| 3. Thu hồi và thông báo | Bàn giao mẫu/hàng theo hướng dẫn, lưu chứng từ; theo dõi bằng mã yêu cầu. | Đơn vị có trách nhiệm thực hiện cảnh báo, thu hồi, xử lý và chi phí theo nghĩa vụ pháp luật; thông báo quyền lợi khách hàng. |
 
 Không yêu cầu khách tự gửi hàng nghi mất an toàn bằng dịch vụ vận chuyển thông thường hoặc chờ phê duyệt hoàn tiền mới thực hiện biện pháp an toàn. Khi có nhiều phản ánh về cùng lô, bộ phận chất lượng rà soát phạm vi ảnh hưởng và phối hợp đơn vị chịu trách nhiệm theo quy trình thu hồi; không công bố kết luận khi chưa xác minh.
 
 Tra cứu thu hồi: vào mục Hỗ trợ đơn hàng/Thông báo thu hồi trên website mô hình hoặc liên hệ Mục 1.2.2; cung cấp tên sản phẩm, số lô, hạn dùng và nơi mua. Đối chiếu với thông báo của đơn vị chịu trách nhiệm (phạm vi lô, thời gian, hướng dẫn bàn giao). Nếu trùng lô, ngừng sử dụng và thực hiện hướng dẫn thu hồi; bên chịu trách nhiệm bố trí thu hồi không thu phí khách, thông báo đổi/hoàn và quyền lợi theo pháp luật. Nếu không đọc được lô, giữ sản phẩm an toàn và yêu cầu xác minh, không tự kết luận ngoài diện thu hồi.
 
-## 3.4. CHÍNH SÁCH ĐỔI TRẢ
+### 3.4. CHÍNH SÁCH ĐỔI TRẢ
 
-### 3.4.1. Điều kiện đổi trả
+#### 3.4.1. Điều kiện đổi trả
 
 Giao sai, thiếu, sai quy cách, hư hỏng, lỗi chất lượng hoặc yêu cầu đổi ý được xem xét theo nhóm hàng. Khách được chọn phương án phù hợp trong phạm vi quyền lợi: giao bù, đổi đúng hàng, hoàn phần lỗi hoặc toàn bộ đơn nếu phải hủy toàn bộ. Bên bán xác minh tồn hàng và khả năng bảo quản; không ép nhận sản phẩm khác hay voucher thay tiền.
 
 Nếu chỉ một phần đơn bị lỗi, khách có thể yêu cầu đổi/hoàn phần đó; tính tiền theo Mục 3.6–3.7. Nếu hàng đổi hết tồn, thông báo thời điểm có hàng dự kiến và cho khách lựa chọn chờ hoặc hoàn tiền phần đủ điều kiện; không ép nhận hàng khác.
 
-### 3.4.2. Thời hạn phản ánh và điều kiện đổi trả theo nhóm sản phẩm
+#### 3.4.2. Thời hạn phản ánh và điều kiện đổi trả theo nhóm sản phẩm
 
-| **Nhóm** | **Giao sai/thiếu/hư khi nhận** | **Lỗi chất lượng** | **Đổi ý tự nguyện** |
+| Nhóm | Giao sai/thiếu/hư khi nhận | Lỗi chất lượng | Đổi ý tự nguyện |
 | --- | --- | --- | --- |
 | Giống cây trồng | Ưu tiên 48 giờ | Ưu tiên 7 ngày; nảy mầm theo mốc thử nghiệm kỹ thuật | Trong 3 ngày; đủ điều kiện Mục 3.4.3 |
 | Gạo đóng gói | Ưu tiên 48 giờ | Ưu tiên 7 ngày | Trong 3 ngày; đủ điều kiện Mục 3.4.3 |
@@ -353,28 +365,28 @@ Nếu chỉ một phần đơn bị lỗi, khách có thể yêu cầu đổi/ho
 
 Các mốc 24 giờ, 48 giờ, 7 ngày tính từ lúc thực nhận và là mốc ưu tiên phản ánh để dễ xác minh, không phải hạn mất quyền khiếu nại đối với lỗi ẩn, lỗi phát hiện muộn hoặc an toàn sản phẩm. Mốc 3 ngày là điều kiện riêng của đổi ý tự nguyện, không áp dụng để bác bỏ lỗi thuộc bên bán.
 
-### 3.4.3. Đổi ý, mua nhầm và trường hợp hạn chế
+#### 3.4.3. Đổi ý, mua nhầm và trường hợp hạn chế
 
 Chỉ áp dụng trong 3 ngày với giống dạng hạt, gạo đóng gói, hạt dinh dưỡng/trái cây sấy, nước mắm, cà phê, bánh kẹo đủ điều kiện: chưa sử dụng, nguyên niêm phong và nhãn, bảo quản đúng, có khả năng kiểm tra. Khách chịu phí theo Mục 3.5 nếu đổi ý được chấp thuận.
 
 Không áp dụng đổi ý tự nguyện với hàng tươi/lạnh hoặc hàng không thể kiểm tra an toàn sau thu hồi, trừ cam kết riêng đã xác nhận hoặc quyền bắt buộc theo pháp luật. Nguyên niêm phong nghĩa là bao bì gốc, tem/nắp niêm phong chưa bị mở, nhãn lô và hạn còn đọc được; không áp dụng điều kiện này để từ chối lỗi chất lượng. Mốc 3 ngày là 72 giờ liên tục từ lúc thực nhận. Hàng đã hết hạn khi giao hoặc hạn còn lại thấp hơn cam kết khi mua: tiếp nhận đổi/hoàn do lỗi bên bán. Hàng còn hạn nhưng khách cho rằng quá ngắn: đối chiếu cam kết và thông tin đã công bố, không mặc định một ngưỡng chung. Không sử dụng hàng hết hạn.
 
-## 3.5. QUY TRÌNH HOÀN HÀNG, ĐỔI HÀNG VÀ CHI PHÍ ĐỔI TRẢ
+### 3.5. QUY TRÌNH HOÀN HÀNG, ĐỔI HÀNG VÀ CHI PHÍ ĐỔI TRẢ
 
-### 3.5.1. Các bước đổi trả hoặc hoàn hàng
+#### 3.5.1. Các bước đổi trả hoặc hoàn hàng
 
-| **Bước** | **Khách hàng thực hiện** | **Doanh nghiệp thực hiện** |
+| Bước | Khách hàng thực hiện | Doanh nghiệp thực hiện |
 | --- | --- | --- |
-| 1\. Gửi yêu cầu | Cung cấp mã đơn, lý do, tên/số lượng hàng, ảnh nếu có; chọn mong muốn đổi hay hoàn tiền. | CSKH ghi nhận mã yêu cầu, xác minh bên bán, điều kiện và thời hạn. |
-| 2\. Xác nhận phương án | Chờ hướng dẫn và xác nhận chi phí nếu có; không tự gửi về địa chỉ chưa xác nhận. | Kho vận/chất lượng xác minh sơ bộ; bên bán thông báo phương án tiếp nhận hàng, phí dự kiến, cách gửi trả và mốc xử lý. Chưa phải quyết định đổi/hoàn cuối cùng. |
-| 3\. Chuẩn bị hàng trả | Nếu cần thu hồi, giữ sản phẩm, bao bì, nhãn và quà kèm liên quan nếu có; đóng gói theo hướng dẫn. Không tự đóng gói hàng nguy hiểm. | Cung cấp mã thu hồi/mã vận đơn, địa chỉ hoặc lịch lấy hàng; hướng dẫn riêng đối với hàng tươi/lạnh. |
-| 4\. Bàn giao | Nếu cần thu hồi, bàn giao tại điểm hoặc theo lịch đã xác nhận; giữ chứng từ/mã vận đơn. | Kho vận xác nhận kiện và tình trạng; cách ly hàng nghi mất an toàn. Nếu được duyệt không cần thu hồi, chuyển bước xác minh trên hồ sơ. |
-| 5\. Kiểm tra và xử lý | Theo dõi trạng thái bằng mã yêu cầu. | Kiểm tra sản phẩm và quyết định phương án đổi/hoàn; thông báo kết quả trong mục tiêu 1–2 ngày làm việc từ khi đủ dữ liệu/hàng cần kiểm tra; trường hợp chuyên môn thông báo mốc riêng. |
-| 6\. Đổi hàng hoặc hoàn tiền | Xác nhận phương án, thông tin nhận hàng hoặc thông tin hoàn tiền qua kênh bảo mật. | Giao bù/đổi và cung cấp mốc giao; nếu hoàn tiền, chuyển Mục 3.6; gửi kết quả và chứng từ. |
+| 1. Gửi yêu cầu | Cung cấp mã đơn, lý do, tên/số lượng hàng, ảnh nếu có; chọn mong muốn đổi hay hoàn tiền. | CSKH ghi nhận mã yêu cầu, xác minh bên bán, điều kiện và thời hạn. |
+| 2. Xác nhận phương án | Chờ hướng dẫn và xác nhận chi phí nếu có; không tự gửi về địa chỉ chưa xác nhận. | Kho vận/chất lượng xác minh sơ bộ; bên bán thông báo phương án tiếp nhận hàng, phí dự kiến, cách gửi trả và mốc xử lý. Chưa phải quyết định đổi/hoàn cuối cùng. |
+| 3. Chuẩn bị hàng trả | Nếu cần thu hồi, giữ sản phẩm, bao bì, nhãn và quà kèm liên quan nếu có; đóng gói theo hướng dẫn. Không tự đóng gói hàng nguy hiểm. | Cung cấp mã thu hồi/mã vận đơn, địa chỉ hoặc lịch lấy hàng; hướng dẫn riêng đối với hàng tươi/lạnh. |
+| 4. Bàn giao | Nếu cần thu hồi, bàn giao tại điểm hoặc theo lịch đã xác nhận; giữ chứng từ/mã vận đơn. | Kho vận xác nhận kiện và tình trạng; cách ly hàng nghi mất an toàn. Nếu được duyệt không cần thu hồi, chuyển bước xác minh trên hồ sơ. |
+| 5. Kiểm tra và xử lý | Theo dõi trạng thái bằng mã yêu cầu. | Kiểm tra sản phẩm và quyết định phương án đổi/hoàn; thông báo kết quả trong mục tiêu 1–2 ngày làm việc từ khi đủ dữ liệu/hàng cần kiểm tra; trường hợp chuyên môn thông báo mốc riêng. |
+| 6. Đổi hàng hoặc hoàn tiền | Xác nhận phương án, thông tin nhận hàng hoặc thông tin hoàn tiền qua kênh bảo mật. | Giao bù/đổi và cung cấp mốc giao; nếu hoàn tiền, chuyển Mục 3.6; gửi kết quả và chứng từ. |
 
-### 3.5.2. Hình thức gửi hàng trả
+#### 3.5.2. Hình thức gửi hàng trả
 
-| **Hình thức** | **Áp dụng và cách thực hiện** |
+| Hình thức | Áp dụng và cách thực hiện |
 | --- | --- |
 | Lấy hàng tại địa chỉ khách | CSKH xác nhận địa chỉ, số kiện, lịch lấy và mã thu hồi. Đối tác đến lấy theo lịch xác nhận, mục tiêu 1–2 ngày làm việc trên tuyến thông thường kể từ khi duyệt thu hồi. Khách bàn giao đúng mã và giữ chứng từ. |
 | Mang đến điểm gửi của đơn vị vận chuyển | CSKH cấp mã gửi trả và xác nhận đơn vị vận chuyển/điểm gửi. Khách mang hàng đã đóng gói đến điểm được chỉ định; giữ biên nhận. Chỉ sử dụng khi loại hàng và điểm gửi đủ điều kiện. |
@@ -383,18 +395,18 @@ Không áp dụng đổi ý tự nguyện với hàng tươi/lạnh hoặc hàng
 | Không cần gửi trả | Doanh nghiệp có thể duyệt xử lý không thu hồi nếu không cần kiểm tra trực tiếp hoặc việc thu hồi không an toàn; thông báo bằng chứng cần giữ và phương án đổi/hoàn. |
 | Lấy hàng không thành công | Khách báo mã yêu cầu; CSKH kiểm tra nguyên nhân và xác nhận lịch mới trong 1 ngày làm việc. Nếu lỗi bên bán/vận chuyển, gia hạn bàn giao, không thu thêm phí hoặc làm mất quyền đổi trả. Hàng tươi/lạnh xử lý theo Mục 3.3 nếu có nguy cơ. |
 
-### 3.5.3. Trách nhiệm chịu chi phí đổi trả
+#### 3.5.3. Trách nhiệm chịu chi phí đổi trả
 
-| **Nguyên nhân** | **Chi phí gửi trả** | **Chi phí giao bù/đổi** |
+| Nguyên nhân | Chi phí gửi trả | Chi phí giao bù/đổi |
 | --- | --- | --- |
 | Giao sai, thiếu, lỗi chất lượng hoặc vận chuyển thuộc trách nhiệm bên bán | Bên bán chịu toàn bộ chi phí hợp lệ. | Khách không chịu phí. |
 | Thu hồi do mất an toàn sản phẩm | Đơn vị chịu trách nhiệm bố trí và chịu chi phí thu hồi. | Không thu phí khắc phục thuộc trách nhiệm bên bán. |
 | Đổi ý tự nguyện được chấp thuận | Khách chịu khoản phí đã được thông báo và đồng ý. | Khách chịu phí nếu đã được thông báo và đồng ý trước. |
 | Ngoại lệ hỗ trợ được duyệt | Theo phương án được xác nhận. | Theo phương án được xác nhận. |
 
-### 3.5.4. Nguyên tắc xử lý chi phí đổi trả
+#### 3.5.4. Nguyên tắc xử lý chi phí đổi trả
 
-| **Nội dung** | **Khách hàng** | **Bên bán/CSKH** | **Nguyên tắc** |
+| Nội dung | Khách hàng | Bên bán/CSKH | Nguyên tắc |
 | --- | --- | --- | --- |
 | Thông báo phí | Xác nhận trước khi gửi trả. | Thông báo khoản phí và căn cứ. | Không tự áp phí chưa xác nhận. |
 | Thanh toán hoặc khấu trừ | Giữ chứng từ nếu đã thanh toán. | Đối chiếu khoản đã trả. | Không thu hoặc khấu trừ hai lần. |
@@ -405,11 +417,11 @@ Chi phí đổi trả được xác định theo nguyên nhân, điều kiện g
 
 Nếu bên bán ứng phí thuộc trách nhiệm khách hàng, chỉ khấu trừ khoản đã được đồng ý một lần. Nếu khách đã thanh toán riêng, không khấu trừ lại. Khoản phí khách đã ứng thuộc trách nhiệm bên bán được hoàn sau đối soát.
 
-## 3.6. CHÍNH SÁCH VÀ QUY TRÌNH HOÀN TIỀN
+### 3.6. CHÍNH SÁCH VÀ QUY TRÌNH HOÀN TIỀN
 
-### 3.6.1. Trường hợp và mức hoàn
+#### 3.6.1. Trường hợp và mức hoàn
 
-| **Trường hợp** | **Cách xác định** |
+| Trường hợp | Cách xác định |
 | --- | --- |
 | Lỗi bên bán/đối tác, hủy toàn bộ | Hoàn 100% tiền thực thu của giao dịch phải hủy toàn bộ, gồm tiền hàng sau giảm và các khoản phí đã thu; không khấu trừ phí phát sinh do lỗi. |
 | Lỗi một phần đơn | Hoàn phần hàng thực trả bị ảnh hưởng + khoản phí trực tiếp gắn phần lỗi/không được cung cấp (nếu có); phí chung cho hàng đã giao có thể giữ nếu vẫn phát sinh hợp lệ và không vi phạm quyền khách. |
@@ -419,9 +431,9 @@ Nếu bên bán ứng phí thuộc trách nhiệm khách hàng, chỉ khấu tr�
 
 Hoàn dựa trên số tiền thực thu, ưu đãi đã phân bổ và phí hợp lệ; không hoàn khoản COD chưa thu hoặc hoàn hai lần cho cùng một phần hàng. Bồi thường thiệt hại (nếu có) được xử lý riêng theo căn cứ và thẩm quyền, không đồng nhất với tiền hoàn.
 
-### 3.6.2. Phương thức và thời gian nhận tiền
+#### 3.6.2. Phương thức và thời gian nhận tiền
 
-| **Phương thức gốc** | **Kênh hoàn** | **Thời gian dự kiến từ khi duyệt** |
+| Phương thức gốc | Kênh hoàn | Thời gian dự kiến từ khi duyệt |
 | --- | --- | --- |
 | Chuyển khoản | Nguồn thanh toán ban đầu, hoặc tài khoản thay thế được xác minh/phê duyệt | 1–3 ngày làm việc |
 | Ví điện tử | Nguồn ban đầu theo hệ thống | 1–3 ngày làm việc hoặc theo nhà cung cấp |
@@ -433,25 +445,25 @@ Thời gian trên tính từ khi yêu cầu được phê duyệt hoàn tiền. 
 
 Nếu đã nhận thông báo hoàn nhưng chưa nhận tiền, CSKH kiểm tra mã giao dịch, trạng thái lệnh và thời hạn của trung gian; cung cấp chứng từ phù hợp, đối soát với kế toán hoặc sàn. Không coi đã gửi lệnh là đã hoàn tất; không tạo lệnh trùng.
 
-### 3.6.3. Thực hiện và theo dõi hoàn tiền
+#### 3.6.3. Thực hiện và theo dõi hoàn tiền
 
-| **Bước** | **Công việc** |
+| Bước | Công việc |
 | --- | --- |
-| 1\. Xác định khoản hoàn | Nếu phải trả hàng, thực hiện Mục 3.5 trước; nếu không cần thu hồi (như thu thừa tiền), CSKH xác minh trực tiếp đơn, lý do và phạm vi hoàn. Kế toán đối chiếu tiền thực thu, ưu đãi từng sản phẩm, phí và khoản đã hoàn; thông báo số tiền và căn cứ. |
-| 2\. Phê duyệt và chuyển tiền | Người có thẩm quyền duyệt; kế toán hoàn về nguồn thanh toán ban đầu hoặc chuyển khoản theo phương thức tại Mục 3.6.2. Nếu cần, khách cung cấp tên chủ tài khoản, ngân hàng và số tài khoản qua kênh bảo mật; không yêu cầu OTP, mật khẩu, PIN hoặc CVV. |
-| 3\. Thông báo và đối soát | CSKH thông báo trạng thái, số tiền, mã giao dịch nếu có; phân biệt đã gửi lệnh với hoàn thành. Nếu khách chưa nhận tiền, tiếp nhận đối soát. |
+| 1. Xác định khoản hoàn | Nếu phải trả hàng, thực hiện Mục 3.5 trước; nếu không cần thu hồi (như thu thừa tiền), CSKH xác minh trực tiếp đơn, lý do và phạm vi hoàn. Kế toán đối chiếu tiền thực thu, ưu đãi từng sản phẩm, phí và khoản đã hoàn; thông báo số tiền và căn cứ. |
+| 2. Phê duyệt và chuyển tiền | Người có thẩm quyền duyệt; kế toán hoàn về nguồn thanh toán ban đầu hoặc chuyển khoản theo phương thức tại Mục 3.6.2. Nếu cần, khách cung cấp tên chủ tài khoản, ngân hàng và số tài khoản qua kênh bảo mật; không yêu cầu OTP, mật khẩu, PIN hoặc CVV. |
+| 3. Thông báo và đối soát | CSKH thông báo trạng thái, số tiền, mã giao dịch nếu có; phân biệt đã gửi lệnh với hoàn thành. Nếu khách chưa nhận tiền, tiếp nhận đối soát. |
 
-### 3.6.4. Ví dụ tính tiền hoàn
+#### 3.6.4. Ví dụ tính tiền hoàn
 
-Ví dụ 1: hàng lỗi do bên bán, giá thực trả 200.000đ, không có phí chiều đi cần hoàn riêng: hoàn 200.000đ, chiều trả miễn phí.  
-Ví dụ 2: hàng đổi ý được duyệt, giá thực trả 200.000đ, giả định phí gửi trả đã xác nhận là 30.000đ do bên bán ứng và khách đồng ý khấu trừ: hoàn 170.000đ. Nếu khách đã trả phí riêng, hoàn 200.000đ.  
+Ví dụ 1: hàng lỗi do bên bán, giá thực trả 200.000đ, không có phí chiều đi cần hoàn riêng: hoàn 200.000đ, chiều trả miễn phí.
+Ví dụ 2: hàng đổi ý được duyệt, giá thực trả 200.000đ, giả định phí gửi trả đã xác nhận là 30.000đ do bên bán ứng và khách đồng ý khấu trừ: hoàn 170.000đ. Nếu khách đã trả phí riêng, hoàn 200.000đ.
 Ví dụ 3: đơn 600.000đ gồm 3 sản phẩm có giá thực trả bằng nhau sau ưu đãi, một sản phẩm lỗi: hoàn 200.000đ tiền hàng, cộng phí trực tiếp phải hoàn nếu có; không truy thu ưu đãi cũ. Các ví dụ giả định chưa hoàn khoản nào trước đó.
 
-## 3.7. KHUYẾN MÃI, VOUCHER VÀ QUÀ TẶNG SAU MUA
+### 3.7. KHUYẾN MÃI, VOUCHER VÀ QUÀ TẶNG SAU MUA
 
-### 3.7.1. Quyền lợi ưu đãi trên đơn đã xác nhận
+#### 3.7.1. Quyền lợi ưu đãi trên đơn đã xác nhận
 
-| **Tình huống** | **Chính sách hậu mãi** |
+| Tình huống | Chính sách hậu mãi |
 | --- | --- |
 | Không được áp dụng đúng giảm giá/miễn phí giao đã xác nhận | Đối chiếu điều kiện và chứng từ đơn; nếu lỗi bên bán, điều chỉnh hoặc hoàn khoản thu sai. |
 | Đổi hàng cùng sản phẩm do lỗi bên bán | Giữ quyền lợi ưu đãi đã xác nhận, không tính thêm phí do lỗi. |
@@ -460,17 +472,19 @@ Ví dụ 3: đơn 600.000đ gồm 3 sản phẩm có giá thực trả bằng nh
 | Khách đổi ý tự nguyện | Đối chiếu điều kiện ưu đãi đã công bố; điều chỉnh ưu đãi/quà kèm chỉ khi có căn cứ hợp lệ đã thông báo trước. |
 | Quà tặng giao thiếu/sai/hư | Tiếp nhận và xác minh chương trình, bổ sung/đổi quà hoặc phương án phù hợp nếu không thể thực hiện. Không quy đổi quà thành tiền nếu không có căn cứ. |
 
-### 3.7.2. Cách xác định khoản hoàn khi có khuyến mãi
+#### 3.7.2. Cách xác định khoản hoàn khi có khuyến mãi
 
 Sử dụng giá trị thực trả của từng sản phẩm sau giảm giá. Nếu ưu đãi chung chưa được phân bổ trên đơn, phân bổ theo tỷ trọng giá trị từng sản phẩm đủ điều kiện sau giảm riêng, làm tròn đến đồng và điều chỉnh phần dư để tổng đúng. Không trừ khoản giảm giá hai lần. Việc cấp lại mã ưu đãi chưa sử dụng được thực hiện nếu điều kiện chương trình và hệ thống của bên cấp cho phép; không mặc định mã đã dùng được hoàn lại hoặc quy đổi tiền mặt.
 
-# PHẦN 4 – QUYỀN LỢI VÀ BẢO VỆ KHÁCH HÀNG
+Ưu đãi cho lần mua tiếp theo, mã mới và quyền lợi khách hàng thân thiết chưa được xác nhận không thuộc nội dung giải đáp hậu mãi của một đơn đã mua. Không suy từ voucher hoặc cước của đơn cũ sang đơn mới.
 
-## 4.1. TRA CỨU HÓA ĐƠN, CHỨNG TỪ VÀ YÊU CẦU HẬU MÃI
+## PHẦN 4 – QUYỀN LỢI VÀ BẢO VỆ KHÁCH HÀNG
+
+### 4.1. TRA CỨU HÓA ĐƠN, CHỨNG TỪ VÀ YÊU CẦU HẬU MÃI
 
 Khách có thể yêu cầu tra cứu chứng từ của đơn đã mua, thông tin thanh toán, phiếu giao nhận, mã vận đơn, mã yêu cầu đổi trả và chứng từ hoàn tiền.
 
-| **Yêu cầu** | **Thông tin cần cung cấp** | **Hướng xử lý** |
+| Yêu cầu | Thông tin cần cung cấp | Hướng xử lý |
 | --- | --- | --- |
 | Tra cứu hóa đơn/chứng từ mua | Mã đơn và thông tin xác thực người mua. | Đơn vị bán/kế toán tra cứu chứng từ đã phát hành qua kênh bảo mật. |
 | Hóa đơn có thông tin sai | Mã đơn, thông tin sai và thông tin đúng có căn cứ. | Kế toán xác minh và thực hiện thủ tục điều chỉnh theo quy định áp dụng. |
@@ -491,13 +505,13 @@ Trạng thái yêu cầu hậu mãi (khác trạng thái giao hàng tại Mục 
 | Không đủ điều kiện | Đã thông báo lý do và quyền yêu cầu xem xét lại theo Mục 4.2.4. |
 | Đã hủy | Khách rút yêu cầu hoặc hồ sơ trùng đã được xác nhận; không hủy nghĩa vụ còn tồn tại. |
 
-## 4.2. TIẾP NHẬN VÀ GIẢI QUYẾT KHIẾU NẠI
+### 4.2. TIẾP NHẬN VÀ GIẢI QUYẾT KHIẾU NẠI
 
-### 4.2.1. Phạm vi và cách gửi khiếu nại
+#### 4.2.1. Phạm vi và cách gửi khiếu nại
 
 Khách có quyền khiếu nại về giao nhận, chất lượng/an toàn, phí, thanh toán, đổi trả, hoàn tiền, khuyến mãi, cách phục vụ và bảo mật thông tin. PANCARE tiếp nhận kể cả khi khách chưa có hóa đơn giấy, ảnh hoặc video; xác minh bằng thông tin phù hợp. Không thu phí giải quyết khiếu nại thông thường.
 
-| **Thông tin cần cung cấp** | **Nội dung** |
+| Thông tin cần cung cấp | Nội dung |
 | --- | --- |
 | Kênh gửi | Hotline 1800 6868 86 (08:00–17:00); email pancare.support@example.com (24/7); hoặc kênh hỗ trợ của bên bán trên đơn. |
 | Tiêu đề email | KHIẾU NẠI – mã đơn hoặc mã yêu cầu nếu có. |
@@ -505,17 +519,17 @@ Khách có quyền khiếu nại về giao nhận, chất lượng/an toàn, ph�
 | Nội dung | Sự việc, thời điểm, số lượng/giá trị bị ảnh hưởng, quá trình đã được hỗ trợ, phương án khách mong muốn. |
 | Tài liệu kèm theo (nếu có) | Ảnh, chứng từ mua, thanh toán, vận đơn, nội dung trao đổi hoặc kết quả xử lý trước đó. |
 
-### 4.2.2. Xử lý khiếu nại và thông báo kết quả
+#### 4.2.2. Xử lý khiếu nại và thông báo kết quả
 
-| **Bước** | **Đơn vị thực hiện** | **Kết quả thông báo cho khách** |
+| Bước | Đơn vị thực hiện | Kết quả thông báo cho khách |
 | --- | --- | --- |
-| 1\. Ghi nhận khiếu nại | CSKH xác nhận nội dung, cấp mã yêu cầu; sử dụng hồ sơ đã có, không yêu cầu khách kể lại toàn bộ. Sự cố an toàn chuyển ngay theo Mục 3.3. | Xác nhận tiếp nhận, đầu mối và thời hạn dự kiến theo Mục 4.2.3. |
-| 2\. Xem xét và xác minh | Bộ phận có trách nhiệm kiểm tra chứng từ, chính sách và kết quả xử lý trước đó (nếu có); chuyển quản lý/người có thẩm quyền khi quá hạn, khó xác minh hoặc có tranh chấp. | Tiến độ, thông tin cần bổ sung nếu có và mốc cập nhật. |
-| 3\. Trả lời và khắc phục | Người có thẩm quyền quyết định phương án và chi phí. Thực hiện giao bù, đổi trả, hoàn tiền hoặc biện pháp phù hợp theo mục chính sách tương ứng. CSKH xác nhận việc thực hiện; nếu khách chưa đồng ý, áp dụng Mục 4.2.4. | Kết quả có lý do, quyền lợi, thời hạn thực hiện, chứng từ nếu có và quyền yêu cầu xem xét lại. |
+| 1. Ghi nhận khiếu nại | CSKH xác nhận nội dung, cấp mã yêu cầu; sử dụng hồ sơ đã có, không yêu cầu khách kể lại toàn bộ. Sự cố an toàn chuyển ngay theo Mục 3.3. | Xác nhận tiếp nhận, đầu mối và thời hạn dự kiến theo Mục 4.2.3. |
+| 2. Xem xét và xác minh | Bộ phận có trách nhiệm kiểm tra chứng từ, chính sách và kết quả xử lý trước đó (nếu có); chuyển quản lý/người có thẩm quyền khi quá hạn, khó xác minh hoặc có tranh chấp. | Tiến độ, thông tin cần bổ sung nếu có và mốc cập nhật. |
+| 3. Trả lời và khắc phục | Người có thẩm quyền quyết định phương án và chi phí. Thực hiện giao bù, đổi trả, hoàn tiền hoặc biện pháp phù hợp theo mục chính sách tương ứng. CSKH xác nhận việc thực hiện; nếu khách chưa đồng ý, áp dụng Mục 4.2.4. | Kết quả có lý do, quyền lợi, thời hạn thực hiện, chứng từ nếu có và quyền yêu cầu xem xét lại. |
 
-### 4.2.3. Mức độ và thời hạn giải quyết
+#### 4.2.3. Mức độ và thời hạn giải quyết
 
-| **Mức xử lý** | **Trường hợp** | **Đầu mối và mốc xử lý** |
+| Mức xử lý | Trường hợp | Đầu mối và mốc xử lý |
 | --- | --- | --- |
 | Thông thường | Sai thông tin, phí, giao nhận, đổi trả hoặc dịch vụ thông thường. | CSKH/quản lý ca; mục tiêu 3 ngày làm việc. |
 | Cần phối hợp chuyên môn hoặc chưa đồng ý | Phải xác minh nhiều bên, tranh chấp chất lượng/chi phí hoặc khách phản đối kết quả lần đầu. | Trưởng nhóm/quản lý và bộ phận chuyên môn; mục tiêu 7 ngày làm việc. |
@@ -523,24 +537,24 @@ Khách có quyền khiếu nại về giao nhận, chất lượng/an toàn, ph�
 
 Thời gian phản hồi ban đầu theo Mục 1.2.3, tính từ lúc tiếp nhận; khiếu nại phải được thông báo tiếp nhận không quá 03 ngày làm việc. Nếu khách gửi yêu cầu thương lượng, đơn vị bán tiếp nhận và tiến hành thương lượng trong 07 ngày làm việc kể từ ngày nhận yêu cầu; nếu từ chối thương lượng, trả lời bằng văn bản và nêu lý do trong thời hạn này. Mốc xử lý của doanh nghiệp không được làm chậm nghĩa vụ pháp luật. Khi chưa thể hoàn tất đúng mốc, CSKH thông báo lý do, người phụ trách và thời hạn cập nhật mới; không đóng hồ sơ chỉ vì đã chuyển bộ phận.
 
-### 4.2.4. Khi khách chưa đồng ý với kết quả
+#### 4.2.4. Khi khách chưa đồng ý với kết quả
 
 Khách liên hệ lại bằng mã yêu cầu hoặc cung cấp nội dung chưa được giải quyết. Quản lý chuyển người có thẩm quyền xem xét lại, kiểm tra lý do, chứng từ và quyền lợi; kết quả được thông báo rõ ràng, có hướng khắc phục nếu phát hiện sai sót. Không yêu cầu khách từ bỏ quyền khiếu nại. Khách có quyền sử dụng các phương thức giải quyết tranh chấp hợp pháp hoặc liên hệ cơ quan/tổ chức có thẩm quyền nếu không đạt thỏa thuận.
 
-## 4.3. QUYỀN RIÊNG TƯ VÀ BẢO MẬT THÔNG TIN
+### 4.3. QUYỀN RIÊNG TƯ VÀ BẢO MẬT THÔNG TIN
 
-### 4.3.1. Dữ liệu được sử dụng trong hậu mãi
+#### 4.3.1. Dữ liệu được sử dụng trong hậu mãi
 
-| **Nhóm dữ liệu** | **Mục đích sử dụng** |
+| Nhóm dữ liệu | Mục đích sử dụng |
 | --- | --- |
 | Tên, số điện thoại/email và địa chỉ giao nhận | Xác thực, liên hệ và bố trí giao/thu hồi hàng. |
 | Mã đơn, sản phẩm, chứng từ thanh toán và ưu đãi | Tra cứu đơn, xác minh quyền lợi, đổi trả và hoàn tiền. |
 | Ảnh/video, nhãn lô, tình trạng sản phẩm | Xác minh phản ánh chất lượng, truy xuất và thu hồi. |
 | Thông tin tài khoản cần thiết cho hoàn tiền | Đối soát và chuyển đúng người có quyền nhận tiền qua kênh bảo mật. |
 
-Thông tin xác thực chỉ cung cấp qua kênh bảo mật của nhân viên có thẩm quyền; không nhập dữ liệu cá nhân thực vào chatbot mô phỏng. Chỉ thu thập dữ liệu cần thiết cho mục đích xử lý; thông báo và có căn cứ xử lý hợp lệ, lấy sự đồng ý khi pháp luật yêu cầu. Không yêu cầu OTP, mật khẩu, PIN, CVV hoặc thông tin đăng nhập. Không sử dụng thông tin hậu mãi cho quảng cáo không có căn cứ hợp lệ.
+Thông tin xác thực chỉ cung cấp qua kênh bảo mật của nhân viên có thẩm quyền; không nhập dữ liệu cá nhân thực vào chatbot chưa có chức năng tiếp nhận bảo mật. Chỉ thu thập dữ liệu cần thiết cho mục đích xử lý; thông báo và có căn cứ xử lý hợp lệ, lấy sự đồng ý khi pháp luật yêu cầu. Không yêu cầu OTP, mật khẩu, PIN, CVV hoặc thông tin đăng nhập. Không sử dụng thông tin hậu mãi cho quảng cáo không có căn cứ hợp lệ.
 
-### 4.3.2. Bảo vệ và quyền của khách hàng
+#### 4.3.2. Bảo vệ và quyền của khách hàng
 
 Doanh nghiệp giới hạn quyền truy cập theo nhiệm vụ, bảo mật thông tin khi lưu và chia sẻ; chỉ cung cấp dữ liệu cần thiết cho đơn vị có trách nhiệm như bên bán, vận chuyển, kế toán hoặc chất lượng. Dữ liệu được lưu theo mục đích và nghĩa vụ pháp luật; hết thời hạn lưu thì xóa hoặc ẩn danh phù hợp, trừ nghĩa vụ lưu giữ hợp pháp.
 
@@ -548,18 +562,20 @@ Khách có thể liên hệ CSKH để yêu cầu truy cập, chỉnh sửa, xó
 
 Nếu nghi giả mạo CSKH, dừng trao đổi và không chuyển tiền, bấm liên kết hoặc cung cấp mã xác thực. Chủ động mở kênh đã xác nhận trên đơn hoặc Mục 1.2.2 để kiểm tra mã yêu cầu; lưu bằng chứng nếu an toàn. Nếu đã chuyển tiền hoặc lộ thông tin tài khoản, liên hệ ngay ngân hàng/đơn vị thanh toán để bảo vệ tài khoản và báo cơ quan có thẩm quyền khi cần.
 
-# PHẦN 5 – CÂU HỎI ĐÁP NHANH
+## PHẦN 5 – CÂU HỎI ĐÁP NHANH
 
-## 5.1. 15 CÂU HỎI THƯỜNG GẶP VÀ TRẢ LỜI
+### 5.1. 15 CÂU HỎI THƯỜNG GẶP VÀ TRẢ LỜI
 
-| **\#** | **Câu hỏi** | **Trả lời** | **Mục** |
+Các câu hỏi dưới đây là ví dụ hậu mãi; chỉ áp dụng đúng điều kiện nêu tại mục được dẫn. Không dùng mục hỏi đáp chung để làm căn cứ cho một mức phí, ưu đãi, thời hạn hoặc chính sách không được nêu tại điều khoản cụ thể.
+
+| # | Câu hỏi | Trả lời | Mục |
 | --- | --- | --- | --- |
 | 1 | Tôi nhận được hàng sai hoặc thiếu sản phẩm thì phải làm gì? | Báo CSKH mã đơn, tên và số lượng hàng sai/thiếu, ảnh hoặc chứng từ nếu có. Bên bán xác minh để giao bù, đổi đúng hàng hoặc hoàn phần lỗi; không thu thêm phí do lỗi bên bán. | 2.3.2 |
 | 2 | Sản phẩm nhận được bị móp, vỡ hoặc rách bao bì thì xử lý thế nào? | Giữ hiện trạng, chụp ảnh nếu an toàn và báo CSKH. Không sử dụng hàng nghi mất an toàn; không tự gửi chai vỡ hoặc hàng nguy hiểm. Bên bán xác minh và hướng dẫn đổi, hoàn hoặc thu hồi. | 2.3.1–2.3.2; 3.3 |
 | 3 | Tôi nhận được sản phẩm hết hạn hoặc cận hạn sử dụng thì phải làm gì? | Không sử dụng hàng hết hạn. Báo CSKH thông tin hạn dùng và chứng từ nếu có. Hàng hết hạn khi giao hoặc hạn còn lại thấp hơn cam kết được tiếp nhận đổi/hoàn; hàng cận hạn đối chiếu cam kết khi mua. | 3.4.3 |
 | 4 | Tôi nên sử dụng và bảo quản sản phẩm như thế nào sau khi mở bao bì? | Tuân thủ hướng dẫn sử dụng, thời hạn và điều kiện bảo quản trên nhãn. Nếu chưa rõ, cung cấp tên sản phẩm để PANCARE hướng dẫn trước khi dùng. | 3.1.3 |
 | 5 | Sản phẩm không đạt chất lượng như công bố thì tôi được hỗ trợ thế nào? | Báo tên sản phẩm, số lô, tình trạng lỗi và điều kiện bảo quản hoặc sử dụng. Bộ phận chất lượng/kỹ thuật xác minh để đề xuất đổi, hoàn hoặc biện pháp khắc phục phù hợp. | 3.1–3.2 |
-| 6 | Tôi phát hiện sản phẩm bị mốc, có dị vật hoặc có mùi bất thường thì phải làm gì? | Ngừng sử dụng, không nếm thử; giữ bao bì, nhãn lô và mẫu nếu an toàn. Báo PANCARE ngay; ngoài giờ  hotline, gửi email với tiêu đề AN TOÀN SẢN PHẨM – KHẨN. Không tự gửi hàng nghi mất an toàn. | 3.3.1–3.3.2 |
+| 6 | Tôi phát hiện sản phẩm bị mốc, có dị vật hoặc có mùi bất thường thì phải làm gì? | Ngừng sử dụng, không nếm thử; giữ bao bì, nhãn lô và mẫu nếu an toàn. Báo PANCARE ngay; ngoài giờ hotline, gửi email với tiêu đề AN TOÀN SẢN PHẨM – KHẨN. Không tự gửi hàng nghi mất an toàn. | 3.3.1–3.3.2 |
 | 7 | Tôi gặp vấn đề về sức khỏe sau khi sử dụng sản phẩm thì phải làm gì? | Ngừng sử dụng và liên hệ cơ sở y tế; trường hợp nghiêm trọng cần trợ giúp khẩn cấp. Báo PANCARE về sản phẩm và sự cố để bộ phận chất lượng tiếp nhận; không chờ kết quả xác minh mới đi khám. | 3.3.1–3.3.2 |
 | 8 | Sản phẩm được đổi trả trong thời hạn bao lâu và cần đáp ứng điều kiện gì? | Đổi ý trong 72 giờ liên tục từ lúc thực nhận nếu đủ điều kiện, chưa sử dụng, nguyên niêm phong; không áp dụng thông thường với hàng tươi/lạnh. Hàng lỗi có mốc phản ánh riêng, báo muộn vẫn được xác minh. | 3.4.2–3.4.3 |
 | 9 | Tôi cần thực hiện những bước nào để đổi hoặc trả hàng? | Gửi yêu cầu, chờ xác nhận phương án tiếp nhận; nếu cần thu hồi, đóng gói và bàn giao theo hướng dẫn, giữ biên nhận. Bên bán quyết định đổi/hoàn sau xác minh. | 3.5.1–3.5.2 |
